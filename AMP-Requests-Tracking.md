@@ -5,8 +5,8 @@
 |Empyrion Galactic Survival|IceOfWraith|Waiting for arbitrary number of ports|
 |Titanfall 2 Northstar|IceOfWraith|DirectX permission issue in Windows, looking into Docker for Linux|
 |Wurm Unlimited|IceOfWraith|Need to add settings to UI|
-|Terraria|Vector <3 | Jasper|Working to add final touches|
-|tModLoader|Vector <3 | Jasper|WIP (Multiple changes needed)|
+|Terraria|Vector <3 Jasper|Working to add final touches|
+|tModLoader|Vector <3 Jasper|WIP (Multiple changes needed)|
 |Wreckfest|Greelan|Console bug listed in PR|
 |Pavlov VR|Greelan|Telnet MD5 required|
 |OpenTTD|DARKACE|Need further setting changes|
